@@ -13,7 +13,7 @@ Now you can start training Rasa NLU:
 
 The NLU is using the train_small.json in the data folder for training. After you trained the Rasa NLU you will find a new folder called models/nlu/current where the trained models of the NLU are located.
 
-Now let's train the actual bot by executing  
+Now let's train the actual bot:  
 `python -m rasa_core.train -s data/weather_stories.md -d weather_domain.yml -o models/dialogue`
 How the bot reacts to user input is defined in data/weather_stories.md, resulting dialogues of this reactions are generated in models/dialogue.
 
