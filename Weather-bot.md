@@ -6,7 +6,7 @@ The purpose of the weather bot is to answer your questions regarding the past, c
 ## Get started
 ### Preparation
 1. Make sure you have a working venv and python installed (to be sure check [First Steps Guide](https://github.com/amos-ws17/amos-ws17-proj1/blob/master/Documenation/Rasa_NLU_first_steps_guide.md))
-2. Checkout the master branch: https://github.com/amos-ws17/amos-ws17-proj1.git
+2. Make sure you have a master branch (sprint-04-release or newer)
 3. Start your venv and cd to _amos-ws17-proj1/workstreambot/weather/_
 
 ### NLU Training
