@@ -30,12 +30,13 @@ If the NLU and core of the bot are trained it is time to start the bot, this is 
 
 ### Using the NLU only
 _Warning: Using the NLU only is currently not working well_  
+
 Start the NLU server after NLU training:
 
     python -m rasa_nlu.server -c nlu_model_config.json
 
 Now it is possible to run commands in the terminal
 
-   curl -XPOST localhost:5000/parse -d '{"project":"nlu","q":"hey"}' | python -mjson.tool
+    curl -XPOST localhost:5000/parse -d '{"project":"nlu","q":"hey"}' | python -mjson.tool
 
 or using your browser: [http://localhost:5000/parse?project=nlu&q=hey](http://localhost:5000/parse?project=nlu&q=hey)
