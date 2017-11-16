@@ -8,7 +8,7 @@ The purpose of the weather bot is to answer your questions regarding the past, c
 2. Checkout the master branch: https://github.com/amos-ws17/amos-ws17-proj1.git
 3. Start your venv and cd to amos-ws17-proj1/workstreambot/weather/
 
-Now you can start training Rasa NLU:\\
+Now you can start training Rasa NLU:  
 `python -m rasa_nlu.train -c nlu_model_config.json --fixed_model_name current`
 
 The NLU is using the train_small.json in the data folder for training. After you trained the Rasa NLU you will find a new folder called models/nlu/current where the trained models of the NLU are located.
