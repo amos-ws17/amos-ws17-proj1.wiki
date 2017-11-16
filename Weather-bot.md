@@ -15,7 +15,9 @@ The NLU is using the train_small.json in the data folder for training. After you
 
 Now let's train the actual bot:  
 `python -m rasa_core.train -s data/weather_stories.md -d weather_domain.yml -o models/dialogue`
+
 How the bot reacts to user input is defined in data/weather_stories.md, resulting dialogues of this reactions are generated in models/dialogue.
 
-If the NLU and core of the bot are trained it is time to start the bot, this is the command: `python -m rasa_core.run -d models/dialogue -u models/nlu/current`
+If the NLU and core of the bot are trained it is time to start the bot, this is the command:  
+`python -m rasa_core.run -d models/dialogue -u models/nlu/current`
 
