@@ -6,7 +6,7 @@ Currently the bot welcomes you after greeting him (hey, hello, etc.), he will an
 You can provide to input parameter to the bot to influence the weather search. First parameter is the location the bot should look for, he will ask you for the location if you don't provide one in first place. You can enter the location by using a city name or German zip code. Second parameter is the date you are looking for. If you don't provide it the bot will look up the current days weather. You can enter the date in the format _dd-MM-YYYY_.  
 The bot remembers the last location and date input, you can simply override it by asking for a different location or day.
 
-_Hint: At the moment the bot is not able to return real weather data, instead he will answer with: Here's what the wheather looks like_
+**Hint:** At the moment the bot is not able to return real weather data, instead he will answer with: _Here's what the wheather looks like_
 
 ## Get started
 ### NLU Training
@@ -29,7 +29,7 @@ If the NLU and core of the bot are trained it is time to start the bot, this is 
     python -m rasa_core.run -d models/dialogue -u models/nlu/current
 
 ### Using the NLU only
-_Hint: Using the NLU only is currently not working well_  
+**Hint:** Using the NLU only is currently not working well
 
 Start the NLU server after NLU training:
 
