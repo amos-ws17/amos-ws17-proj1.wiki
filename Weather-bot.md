@@ -1,14 +1,14 @@
 # Weather bot
-
-## Purpose
 The purpose of the weather bot is to answer your questions regarding the past, current or future weather in your town or a place you want to be.
 
-## Get started
-### Preparation
-1. Make sure you have a working venv and python installed (to be sure check [First Steps Guide](https://github.com/amos-ws17/amos-ws17-proj1/blob/master/Documenation/Rasa_NLU_first_steps_guide.md))
-2. Make sure you have a master branch (sprint-04-release or newer)
-3. Start your venv and cd to _amos-ws17-proj1/workstreambot/weather/_
+## Current state
+Currently the bot welcomes you after greeting him (hey, hello, etc.), he will answer your weather question, for example _What will the weather be in Berlin?_ and wishes you a nice day if you don't need his help anymore.  
+You can provide to input parameter to the bot to influence the weather search. First parameter is the location the bot should look for, he will ask you for the location if you don't provide one in first place. You can enter the location by using a city name or German zip code. Second parameter is the date you are looking for. If you don't provide it the bot will look up the current days weather. You can enter the date in the format _dd-MM-YYYY_.  
+The bot remembers the last location and date input, you can simply override it by asking for a different location or day.
 
+_Hint: At the moment the bot is not able to return real weather data, instead he will answer with: Here's what the wheather looks like_
+
+## Get started
 ### NLU Training
 Now you can start training Rasa NLU:
 
@@ -29,7 +29,7 @@ If the NLU and core of the bot are trained it is time to start the bot, this is 
     python -m rasa_core.run -d models/dialogue -u models/nlu/current
 
 ### Using the NLU only
-_Warning: Using the NLU only is currently not working well_  
+_Hint: Using the NLU only is currently not working well_  
 
 Start the NLU server after NLU training:
 
