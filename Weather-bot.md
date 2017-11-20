@@ -2,11 +2,48 @@
 The purpose of the weather bot is to answer your questions regarding the past, current or future weather in your town or a place you want to be.
 
 ## Current state
-Currently the bot welcomes you after greeting him (hey, hello, etc.), he will answer your weather question, for example _What will the weather be in Berlin?_ and wishes you a nice day if you don't need his help anymore.  
-You can provide to input parameter to the bot to influence the weather search. First parameter is the location the bot should look for, he will ask you for the location if you don't provide one in first place. You can enter the location by using a city name or German zip code. Second parameter is the date you are looking for. If you don't provide it the bot will look up the current days weather. You can enter the date in the format _dd-MM-YYYY_.  
-The bot remembers the last location and date input, you can simply override it by asking for a different location or day.
+Currently the bot welcomes you after greeting him
 
-**Hint:** At the moment the bot is not able to return real weather data, instead he will answer with: _Here's what the wheather looks like_
+    You: Hey  
+    Bot: Hey there!  
+    Bot: How can I help you?
+
+He will answer your weather question, for example
+
+    You: What will the weather be in Berlin?
+    Bot: I'm on it!
+    Bot: Ok let me see what I can find.
+    Bot: Yahoo! Weather for Berlin, BE, DE  
+    Bot: Condition: Showers  
+    Bot: The currrent temperature is 5 degree  
+    Bot: Last updated Mon, 20 Nov 2017 06:00 PM CET
+
+and wishes you a nice day if you don't need his help anymore
+
+    Bot: Is there anything more that I can help with?  
+    You: No, thanks  
+    Bot: Aloha
+
+You can provide two input parameters to the bot to influence the weather search. First parameter is the location the bot should look for, he will ask you for the location if you don't provide one in first place. A valid city name is required like _Berlin_. 
+
+**Hint:** At the moment the bot can only search for weather of cities their name consists of one word, cities like _New York_ are not supported for now.
+
+The second parameter is the date you are looking for. If you don't provide it the bot will look up the current days weather (see above). You can enter the date in the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format _yyyy-MM-dd_:
+
+    You: What will the weather be in Berlin on 2017-11-22?
+    Bot: I'm on it!
+    Bot: Ok let me see what I can find.
+    Bot: Yahoo! Weather for Berlin, BE, DE on 22 Nov 2017  
+    Bot: Condition: Rain
+    Bot: The temperature is between 5 and 9 degree
+
+or by asking for a day of the week:
+
+    You: What will the weather be in Berlin next Saturday?
+    Bot: I'm on it!
+    Bot: ...
+
+The bot remembers the last location and date input, you can simply override it by asking for a different location or day.
 
 ## Get started
 ### NLU Training
@@ -19,14 +56,14 @@ The NLU is using the train_small.json in the data folder for training. After you
 ### Core Training
 Now let's train the actual bot:
 
-    python -m rasa_core.train -s data/weather_stories.md -d weather_domain.yml -o models/dialogue
+    python -m rasa_core.train -s data/weather_stories.md -d weather_domain.yml -o project/dialogue
 
 How the bot reacts to user input is defined in data/weather_stories.md, resulting dialogues of this reactions are generated in _models/dialogue_.
 
 ### Starting the bot
 If the NLU and core of the bot are trained it is time to start the bot, this is the command:
 
-    python -m rasa_core.run -d models/dialogue -u models/nlu/current
+    python -m rasa_core.run -d project/dialogue -u project/nlu/current
 
 ### Using the NLU only
 **Hint:** Using the NLU only is currently not working well
