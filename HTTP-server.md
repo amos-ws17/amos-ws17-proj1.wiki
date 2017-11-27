@@ -25,7 +25,20 @@ He will again tell us which action we should execute (see [Rasa Core documentati
 ## Enable HTTP for our case
 The default HTTP connection above is nice to have but of course we want to the execution of action is done by the bot itself. For this we need to add and change something.
 
-### Adding input and output channel
-tbd
-### Changing the run command
-tbd
+### Changing Rasa Core
+First step to enable HTTP is to add the bot.py, you can find in _workstreambot/base_rasa_core/channels_, to your rasa core channels (_venv/lib/python2.7/site-packages/rasa_core/channels_).  
+Second you need to replace the run.py (_workstreambot/base_rasa_core_) in _venv/lib/python2.7/site-packages/rasa_core_.
+
+### Start the server
+Now we can start the server, of course training the models before is required:
+```
+```
+Let's greet the bot
+```
+curl -X POST http://localhost:5002/bot/default/execute?query=hey
+```
+If the bot is nice he will greet back
+```
+Hey there!
+How can I help you?
+```
