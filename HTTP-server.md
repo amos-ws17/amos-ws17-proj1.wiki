@@ -6,7 +6,7 @@ Using Rasa Core enables us to use HTTP for communication by default. For this we
 python -m rasa_core.server -d project/dialogue -u project/nlu/current (for weather bot)
 python -m rasa_core.server -d models/dialogue -u models/nlu/current (for sightseeing bot)
 ```
-**Hint:** Of course the bot needs to be trained first (see [Weather](https://github.com/amos-ws17/amos-ws17-proj1/wiki/Weather-bot) or [Sightseeing](https://github.com/amos-ws17/amos-ws17-proj1/blob/master/workstreambot/sightseeing/Demo%20README.md))and the command needs to be executed in _workstreambot/weather_ or _workstreambot/sightseeing_.
+**Hint:** Of course the bot needs to be trained first (see [Weather](https://github.com/amos-ws17/amos-ws17-proj1/wiki/Weather-bot#get-started) or [Sightseeing](https://github.com/amos-ws17/amos-ws17-proj1/blob/master/workstreambot/sightseeing/Demo%20README.md#demo-setup))and the command needs to be executed in _workstreambot/weather_ or _workstreambot/sightseeing_.
 
 If we start talking to the **weather bot** with
 ```
@@ -32,7 +32,16 @@ Second you need to replace the run.py (_workstreambot/base_rasa_core_) in _venv/
 ### Start the server
 Now we can start the server, of course training the models before is required:
 ```
+python -m rasa_core.run -d project/dialogue -u project/nlu/current -c bot
 ```
+The arguments of the run command are
+* `-d` which is the path to the Rasa Core model **(required)**
+* `-u` which is the path to the Rasa NLU model **(required)**
+* `-c` which specifies the connector we added before **(required)**
+* `-o` which is the path to the log file
+* `-p` which customizes the port (5002 by default)
+
+### Talking to the bot
 Let's greet the bot
 ```
 curl -X POST http://localhost:5002/bot/default/execute?query=hey
@@ -42,3 +51,4 @@ If the bot is nice he will greet back
 Hey there!
 How can I help you?
 ```
+Of course the bot is able to talk to your friends as well. Changing `default` in the url will change the discussion. The state of the old discussion is saved so you can switch back to it later.  
