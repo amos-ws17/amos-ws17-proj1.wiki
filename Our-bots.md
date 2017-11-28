@@ -38,6 +38,9 @@ Now it is possible to run commands in the terminal
 
 or using your browser: [http://localhost:5000/parse?project=nlu&q=hey](http://localhost:5000/parse?project=nlu&q=hey)
 
+### HTTP instead of command line
+If you want to use a HTTP connection instead of command lines here it you find how it's done: [Enable HTTP](https://github.com/amos-ws17/amos-ws17-proj1/wiki/Connect-via-HTTP)  
+
 ## Current state
 
 ### Weather bot
