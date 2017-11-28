@@ -3,8 +3,7 @@
 ## Default implementation
 Using Rasa Core enables us to use HTTP for communication by default. For this we need to execute 
 ```
-python -m rasa_core.server -d project/dialogue -u project/nlu/current (for weather bot)
-python -m rasa_core.server -d models/dialogue -u models/nlu/current (for sightseeing bot)
+python -m rasa_core.server -d project/dialogue -u project/nlu/current
 ```
 **Hint:** Of course the bot needs to be trained first (see [Weather](https://github.com/amos-ws17/amos-ws17-proj1/wiki/Weather-bot#get-started) or [Sightseeing](https://github.com/amos-ws17/amos-ws17-proj1/blob/master/workstreambot/sightseeing/Demo%20README.md#demo-setup))and the command needs to be executed in _workstreambot/weather_ or _workstreambot/sightseeing_.
 
