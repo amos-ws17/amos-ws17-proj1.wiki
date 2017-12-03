@@ -22,7 +22,7 @@ The arguments of the run command are
 ### Talking to the bot
 Let's greet the bot
 ```
-curl -X POST http://localhost:5002/bot/default/execute?query=hey
+curl -X POST http://localhost:5002/bot/default/execute?query=hey | python -mjson.tool
 ```
 If the bot is nice he will greet back
 ```
