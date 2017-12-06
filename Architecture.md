@@ -1,3 +1,3 @@
 # Architecture of the system
 
-![architecture diagramm](https://lh6.googleusercontent.com/VifCE86hJNaHJFDL6RCY5Mih8St9IG0dp8jz8uJ5tIybHL6EMdOUVdJyGjB7PNotTufM9CIqqdmV1zsWme29=w1920-h887-rw)
+![architecture diagramm](https://lh4.googleusercontent.com/mKlXtO_v5QkyxBTOdnaNaUZ5ZFeMwS-osjZB6Ow6bSNSjIrPgqjQ6sl95U8jUg65Qv48ky9nuHUjdrIx5yoC=w1920-h887-rw)
