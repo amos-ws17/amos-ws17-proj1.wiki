@@ -5,6 +5,7 @@ Currently we have two different bots in development, you can find their [current
 Before start training a bot make sure you're in the right location.
 * **Weather bot:** _amos-ws17-proj1/workstreambot/weather/_
 * **Sightseeing bot:** _amos-ws17-proj1/workstreambot/sightseeing/_
+* **Restaurant bot:** _amos-ws17-proj1/workstreambot/restaurant/_
 
 ### NLU Training
 Now you can start training Rasa NLU:
