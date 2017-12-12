@@ -10,7 +10,7 @@ Before start training a bot make sure you're in the right location.
 ### NLU Training
 Now you can start training Rasa NLU:
 
-    python -m rasa_nlu.train -c nlu_model_config.json --fixed_model_name current
+    python -m rasa_nlu.train -c nlu_model_config.json
 
 The NLU is using the train_full.json in the data folder for training. After you trained the Rasa NLU you will find a new folder called _project/nlu/current_ where the trained models of the NLU are located.
 
