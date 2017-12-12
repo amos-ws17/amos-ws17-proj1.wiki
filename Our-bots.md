@@ -27,7 +27,6 @@ If the NLU and core of the bot are trained it is time to start the bot, this is 
     python -m rasa_core.run -d project/dialogue -u project/nlu/current
 
 ### Using the NLU only
-**Hint:** Using the NLU only is currently not working well
 
 Start the NLU server after NLU training:
 
