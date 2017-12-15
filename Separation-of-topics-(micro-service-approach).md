@@ -66,5 +66,5 @@ The creation of domain and stories stays the same like in a one dialogue approac
 By default the responses of the service are defined in the _domain.yml_ as `templates`, to customize these it is necessary to create a python file. For more information take a look into [Defining Custom Actions](https://core.rasa.ai/domains.html#defining-custom-actions).
 
 # Training and execution
-Training: `python train.py -d <topic>`  
-Execution: `python run.py -d <topic>`
+Training: `python train.py -d <your dialogue>`  
+Execution: `python run.py -d <your dialogue>`
