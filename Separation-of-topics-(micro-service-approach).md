@@ -3,7 +3,7 @@ The first approach has two major disadvantages:
 * growing complexity of the dialogue means creating thousands of conversation scenarios
 * adding new steps into the dialogue can affect multiple topics which means scenario refactoring for all affected topics
 
-# Creating a topic
+# Creating a topic dialogue
 The creation of a new topic dialogue requires the creation of several files. As a first step it is recommended to create a dialogue flow chart to define the inputs of a user and the responses of the service even if the diagram is not required for training or execution.  
 For training and execution the following files are required:
 * domain.yml
