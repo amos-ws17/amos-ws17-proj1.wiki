@@ -37,7 +37,7 @@ source venv/bin/activate
 Install Rasa NLU
 
 ```
-pip3 install rasa_nlu
+pip install rasa_nlu
 ```
 
 Install necessary libraries
