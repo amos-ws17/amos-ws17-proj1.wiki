@@ -67,7 +67,7 @@ By default the responses of the service are defined in the _domain.yml_ as `temp
 >**Note:** The message given to `dispatcher` needs to be JSON format.
 
 # Training and execution
-For training and execution the following commands should be executed inside _workstreambot/_ and requires the installation listed in [README](https://github.com/amos-ws17/amos-ws17-proj1/blob/master/README.md).
+For training and execution the following commands should be executed inside _workstreambot/_ and requires the installation listed in [Getting started](https://github.com/amos-ws17/amos-ws17-proj1/wiki#getting-started).
 
 ## _your_new_dialogue_ only
 Training: `python -m train -d <your_new_dialogue> -n <nlu_training_data.json>`  
