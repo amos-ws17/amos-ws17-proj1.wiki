@@ -1,1 +1,0 @@
-Welcome to the amos-ws17-proj1 wiki here you can find all information for using the service on your own.
