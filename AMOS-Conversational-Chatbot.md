@@ -18,13 +18,13 @@ Then navigate to the newly created _amos-ws17-proj1_ folder and type in the foll
 docker-compose up
 ```
 
-### Manual installation and deployment
+### Manual installation
 
 Install a virtualenv in a desired location
 
 ```
 sudo pip install virtualenv
-#cd to our desired location
+# cd to our desired location
 virtualenv -p python venv
 ```
 
@@ -60,7 +60,25 @@ For more details on installing Rasa take a look into the [Rasa NLU](http://nlu.r
 
 ## Running the tests
 
-TODO
+Start your venv
+
+```
+# cd to our desired location
+source venv/bin/activate
+```
+
+Train the models (in this case all)
+
+```
+# cd to amos-ws17/workstreambot
+python -m train -d scrum+kanban -n nlu_training_data_full.json
+```
+
+Run the tests
+
+```
+python -m pytest test/ #execute all component tests
+```
 
 ## Built With
 
